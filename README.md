@@ -1,8 +1,8 @@
 # Name in Bloom
 
-[![Name in Bloom](feature.svg)](https://name-in-bloom-mctr07.vercel.app/)
+[![Name in Bloom](feature.svg)](https://mctr07-name-in-bloom.vercel.app/)
 
-[Open the live website](https://name-in-bloom-mctr07.vercel.app/)
+[Open the live website](https://mctr07-name-in-bloom.vercel.app/)
 
 Turn a name or handle into a botanical bouquet. Try `Ary_07-J.K`, choose a satin bow, then pick a paper color for the finished card.
 
